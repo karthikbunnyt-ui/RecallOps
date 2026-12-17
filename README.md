@@ -112,8 +112,9 @@ data/             sample_incidents.json (demo mode), memory_seed.json (sample hi
 ```
 
 ## Team
-- Member 1: Backend + AI (agent, memory, API)
+- Member 1: Backend 
 - Member 2: Frontend + demo (RecallOps UI)
+- member 3: AI (agent, memory, API)
 
 ## Roadmap
 Connect real remediation runners behind the allowlist, add DNS/WAF/API gateway and rate limiting, and pull incidents from monitoring tools automatically.
