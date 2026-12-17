@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+
+data/incidents_store.json
+
+_.env.example
+_.gitignore
